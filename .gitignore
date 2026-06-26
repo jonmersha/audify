@@ -1,0 +1,36 @@
+# ── Gradle ───────────────────────────────────────────────────────────────────
+*.iml
+.gradle
+.kotlin
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# ── Android Studio / IntelliJ ─────────────────────────────────────────────────
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+
+# ── Local configuration (machine-specific, never commit) ──────────────────────
+/local.properties
+local.properties
+
+# ── Secrets / credentials ─────────────────────────────────────────────────────
+.env
+*.jks
+*.keystore
+debug.keystore
+
+# ── Build outputs ─────────────────────────────────────────────────────────────
+/app/release/
+/app/build/
+
+# ── Project metadata & assets not relevant to source control ──────────────────
+metadata.json
+doc.pdf
+assets/.aistudio/
